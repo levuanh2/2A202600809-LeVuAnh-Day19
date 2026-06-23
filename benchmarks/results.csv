@@ -1,0 +1,31 @@
+# Benchmark Summary
+# flat_entity_recall_mean: 0.0917
+# graph_entity_recall_mean: 0.2417
+# flat_latency_mean: 5.9455
+# graph_latency_mean: 0.0052
+# flat_entity_hits_total: 5
+# graph_entity_hits_total: 9
+# expected_entity_count_total: 32
+# graph_retrieval_nodes_mean: 5.55
+# graph_context_length_mean: 2071.9
+id,question,expected_entities,flat_rag_answer,graph_rag_answer,flat_latency,graph_latency,flat_entity_hits,graph_entity_hits,expected_entity_count,flat_entity_recall,graph_entity_recall,graph_retrieval_nodes,graph_context_length
+q1,Who founded NovaTech Industries and where was it founded?,NovaTech Industries|Elena Vasquez|San Francisco,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,8.7653,0.0077,3,3,3,1.0,1.0,11,4091
+q2,Which company did NovaTech acquire in 2019 and who led that company?,CloudSentinel|Raj Patel,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.443,0.0076,0,0,2,0.0,0.0,11,4091
+q3,What product succeeded Atlas and when was it released?,Helix,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,Atlas is a distributed compute platform launched by NovaTech in 2017.,5.4825,0.0018,0,0,1,0.0,0.0,1,79
+q4,Who manages the Singapore office and which team does she lead?,Mei Lin,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,"Based on the knowledge graph, I cannot find a specific answer. NovaTech Industries is the primary entity in the graph.",5.6781,0.0023,0,0,1,0.0,0.0,0,0
+q5,Name the generative AI product launched in 2023 and the team behind it.,Horizon|Applied AI,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,I cannot find this information in the graph.,5.51,0.0008,0,0,2,0.0,0.0,0,0
+q6,Who are the members of NovaTech's board mentioned in the corpus?,Elena Vasquez|David Chen|Priya Nair,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.4654,0.0056,1,1,3,0.3333,0.3333,11,4091
+q7,Which quantum computing startup did NovaTech partner with in 2024?,QuantumLeap Systems,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.4739,0.0045,0,0,1,0.0,0.0,11,4091
+q8,What happened to DataMesh in 2022 and who co-founded it?,DataMesh|Sarah Okonkwo|Jonas Berg,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.7683,0.0064,0,0,3,0.0,0.0,3,721
+q9,Who leads model evaluation on the Applied AI team?,Lila Johansson,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,"Based on the knowledge graph, I cannot find a specific answer. NovaTech Industries is the primary entity in the graph.",5.793,0.003,0,0,1,0.0,0.0,0,0
+q10,Where did Kai Nakamura work before joining NovaTech?,DeepThought Labs,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.7885,0.0041,0,0,1,0.0,0.0,11,4091
+q11,Which city hosts NovaTech's fourth hub opened in late 2024?,Toronto,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.8585,0.0105,0,0,1,0.0,0.0,11,4091
+q12,What industry focus does the Toronto team have?,healthcare|financial services,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,"Based on the knowledge graph, I cannot find a specific answer. NovaTech Industries is the primary entity in the graph.",5.8501,0.0035,0,0,2,0.0,0.0,0,0
+q13,Who founded StreamFlow and what is its relationship with NovaTech?,Carlos Mendez|StreamFlow,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.8972,0.0041,0,0,2,0.0,0.0,13,4475
+q14,Which DeepThought Labs founder specializes in neural architecture search?,Marcus Webb,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,DeepThought Labs specializes in neural architecture search and was founded by Marcus Webb.,6.0469,0.0048,0,1,1,0.0,1.0,0,0
+q15,Who became Chief Security Officer after the CloudSentinel acquisition?,Raj Patel,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.8666,0.01,0,0,1,0.0,0.0,3,3003
+q16,What is Omar Hassan's current role and previous company?,Omar Hassan|Meridian Health Tech,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,Omar Hassan leads NovaTech's Toronto hub and previously worked at Meridian Health Tech.,5.9313,0.0012,0,2,2,0.0,1.0,0,0
+q17,Which product is built on large language models?,Horizon,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,"Based on the knowledge graph, I cannot find a specific answer. NovaTech Industries is the primary entity in the graph.",5.8345,0.0042,0,0,1,0.0,0.0,0,0
+q18,Who joined the QuantumLeap advisory board in 2024?,David Chen,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,"NovaTech's board includes Elena Vasquez as Chair, David Chen as CFO, and Priya Nair as CTO.",6.1128,0.0035,0,1,1,0.0,1.0,1,48
+q19,Which NovaTech product integrates with StreamFlow and DataMesh?,Helix,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,6.6327,0.0104,0,0,1,0.0,0.0,13,4475
+q20,Who are the founders of QuantumLeap Systems and NovaTech Industries?,Aisha Khan|Elena Vasquez,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco.,5.7114,0.0071,1,1,2,0.5,0.5,11,4091

@@ -1,0 +1,254 @@
+[
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "NovaTech Industries",
+    "predicate": "founded_by",
+    "object": "Elena Vasquez",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "NovaTech Industries",
+    "predicate": "acquired",
+    "object": "CloudSentinel",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "CloudSentinel",
+    "predicate": "led_by",
+    "object": "Raj Patel",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "Raj Patel",
+    "predicate": "works_for",
+    "object": "NovaTech Industries",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Atlas",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Helix",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Horizon",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "NovaTech Industries",
+    "predicate": "partners_with",
+    "object": "QuantumLeap Systems",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "NovaTech Industries",
+    "predicate": "acquired",
+    "object": "DataMesh",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "DataMesh",
+    "predicate": "co_founded_by",
+    "object": "Sarah Okonkwo",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "DataMesh",
+    "predicate": "co_founded_by",
+    "object": "Jonas Berg",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "subject": "StreamFlow",
+    "predicate": "founded_by",
+    "object": "Carlos Mendez",
+    "description": "NovaTech Industries was founded in 2015 by Elena Vasquez in San Francisco. The company initially focused on enterprise AI infrastructure, but later expanded into cloud-native security and data observability. Its first major product was Atla"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "NovaTech Industries",
+    "predicate": "founded_by",
+    "object": "Elena Vasquez",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "NovaTech Industries",
+    "predicate": "acquired",
+    "object": "CloudSentinel",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "CloudSentinel",
+    "predicate": "led_by",
+    "object": "Raj Patel",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "Raj Patel",
+    "predicate": "works_for",
+    "object": "NovaTech Industries",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Atlas",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Helix",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Horizon",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "NovaTech Industries",
+    "predicate": "partners_with",
+    "object": "QuantumLeap Systems",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "NovaTech Industries",
+    "predicate": "acquired",
+    "object": "DataMesh",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "DataMesh",
+    "predicate": "co_founded_by",
+    "object": "Sarah Okonkwo",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "DataMesh",
+    "predicate": "co_founded_by",
+    "object": "Jonas Berg",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "subject": "StreamFlow",
+    "predicate": "founded_by",
+    "object": "Carlos Mendez",
+    "description": "Chen as CFO, and Priya Nair as CTO. In 2024, the company announced a strategic partnership with QuantumLeap Systems, a quantum computing startup founded by Aisha Khan. The partnership focuses on hybrid quantum-classical optimization for sup"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "NovaTech Industries",
+    "predicate": "founded_by",
+    "object": "Elena Vasquez",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "NovaTech Industries",
+    "predicate": "acquired",
+    "object": "CloudSentinel",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "CloudSentinel",
+    "predicate": "led_by",
+    "object": "Raj Patel",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "Raj Patel",
+    "predicate": "works_for",
+    "object": "NovaTech Industries",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Atlas",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Helix",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "NovaTech Industries",
+    "predicate": "launched",
+    "object": "Horizon",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "NovaTech Industries",
+    "predicate": "partners_with",
+    "object": "QuantumLeap Systems",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "NovaTech Industries",
+    "predicate": "acquired",
+    "object": "DataMesh",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "DataMesh",
+    "predicate": "co_founded_by",
+    "object": "Sarah Okonkwo",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "DataMesh",
+    "predicate": "co_founded_by",
+    "object": "Jonas Berg",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "subject": "StreamFlow",
+    "predicate": "founded_by",
+    "object": "Carlos Mendez",
+    "description": "022. DeepThought Labs was founded by Marcus Webb and specializes in neural architecture search. In late 2024, NovaTech opened a fourth hub in Toronto, led by Omar Hassan. The Toronto team focuses on regulated-industry AI solutions for healt"
+  }
+]

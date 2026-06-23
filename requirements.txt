@@ -1,0 +1,8 @@
+networkx
+matplotlib
+chromadb
+pandas
+requests
+python-dotenv
+pydantic-settings
+pydantic

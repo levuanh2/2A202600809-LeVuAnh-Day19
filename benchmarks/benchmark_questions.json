@@ -1,0 +1,102 @@
+[
+  {
+    "id": "q1",
+    "question": "Who founded NovaTech Industries and where was it founded?",
+    "expected_entities": ["NovaTech Industries", "Elena Vasquez", "San Francisco"]
+  },
+  {
+    "id": "q2",
+    "question": "Which company did NovaTech acquire in 2019 and who led that company?",
+    "expected_entities": ["CloudSentinel", "Raj Patel"]
+  },
+  {
+    "id": "q3",
+    "question": "What product succeeded Atlas and when was it released?",
+    "expected_entities": ["Helix"]
+  },
+  {
+    "id": "q4",
+    "question": "Who manages the Singapore office and which team does she lead?",
+    "expected_entities": ["Mei Lin"]
+  },
+  {
+    "id": "q5",
+    "question": "Name the generative AI product launched in 2023 and the team behind it.",
+    "expected_entities": ["Horizon", "Applied AI"]
+  },
+  {
+    "id": "q6",
+    "question": "Who are the members of NovaTech's board mentioned in the corpus?",
+    "expected_entities": ["Elena Vasquez", "David Chen", "Priya Nair"]
+  },
+  {
+    "id": "q7",
+    "question": "Which quantum computing startup did NovaTech partner with in 2024?",
+    "expected_entities": ["QuantumLeap Systems"]
+  },
+  {
+    "id": "q8",
+    "question": "What happened to DataMesh in 2022 and who co-founded it?",
+    "expected_entities": ["DataMesh", "Sarah Okonkwo", "Jonas Berg"]
+  },
+  {
+    "id": "q9",
+    "question": "Who leads model evaluation on the Applied AI team?",
+    "expected_entities": ["Lila Johansson"]
+  },
+  {
+    "id": "q10",
+    "question": "Where did Kai Nakamura work before joining NovaTech?",
+    "expected_entities": ["DeepThought Labs"]
+  },
+  {
+    "id": "q11",
+    "question": "Which city hosts NovaTech's fourth hub opened in late 2024?",
+    "expected_entities": ["Toronto"]
+  },
+  {
+    "id": "q12",
+    "question": "What industry focus does the Toronto team have?",
+    "expected_entities": ["healthcare", "financial services"]
+  },
+  {
+    "id": "q13",
+    "question": "Who founded StreamFlow and what is its relationship with NovaTech?",
+    "expected_entities": ["Carlos Mendez", "StreamFlow"]
+  },
+  {
+    "id": "q14",
+    "question": "Which DeepThought Labs founder specializes in neural architecture search?",
+    "expected_entities": ["Marcus Webb"]
+  },
+  {
+    "id": "q15",
+    "question": "Who became Chief Security Officer after the CloudSentinel acquisition?",
+    "expected_entities": ["Raj Patel"]
+  },
+  {
+    "id": "q16",
+    "question": "What is Omar Hassan's current role and previous company?",
+    "expected_entities": ["Omar Hassan", "Meridian Health Tech"]
+  },
+  {
+    "id": "q17",
+    "question": "Which product is built on large language models?",
+    "expected_entities": ["Horizon"]
+  },
+  {
+    "id": "q18",
+    "question": "Who joined the QuantumLeap advisory board in 2024?",
+    "expected_entities": ["David Chen"]
+  },
+  {
+    "id": "q19",
+    "question": "Which NovaTech product integrates with StreamFlow and DataMesh?",
+    "expected_entities": ["Helix"]
+  },
+  {
+    "id": "q20",
+    "question": "Who are the founders of QuantumLeap Systems and NovaTech Industries?",
+    "expected_entities": ["Aisha Khan", "Elena Vasquez"]
+  }
+]

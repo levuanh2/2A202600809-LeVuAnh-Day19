@@ -1,0 +1,50 @@
+[
+  {
+    "name": "NovaTech Industries",
+    "type": "Company",
+    "description": "Enterprise AI infrastructure company founded in 2015",
+    "source_text": "NovaTech Industries was founded in 2015"
+  },
+  {
+    "name": "Elena Vasquez",
+    "type": "Person",
+    "description": "Founder and Chair of NovaTech Industries",
+    "source_text": "founded in 2015 by Elena Vasquez"
+  },
+  {
+    "name": "Atlas",
+    "type": "Product",
+    "description": "Distributed compute platform launched in 2017",
+    "source_text": "Atlas, a distributed compute platform launched in 2017"
+  },
+  {
+    "name": "CloudSentinel",
+    "type": "Company",
+    "description": "Security startup acquired by NovaTech in 2019",
+    "source_text": "NovaTech acquired CloudSentinel in 2019"
+  },
+  {
+    "name": "Raj Patel",
+    "type": "Person",
+    "description": "Chief Security Officer at NovaTech",
+    "source_text": "Raj Patel, to strengthen its cloud security portfolio"
+  },
+  {
+    "name": "Helix",
+    "type": "Product",
+    "description": "Unified data and AIops suite released in 2021",
+    "source_text": "Helix, released in 2021"
+  },
+  {
+    "name": "Mei Lin",
+    "type": "Person",
+    "description": "Singapore office manager and APAC go-to-market leader",
+    "source_text": "Singapore office is managed by Mei Lin"
+  },
+  {
+    "name": "Horizon",
+    "type": "Product",
+    "description": "Generative AI product launched in 2023",
+    "source_text": "Horizon, a generative AI product built on large language models"
+  }
+]
